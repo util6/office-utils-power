@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "office-utils": {
+      "command": "python3",
+      "args": ["-m", "office_utils.mcp_server"]
+    }
+  }
+}
